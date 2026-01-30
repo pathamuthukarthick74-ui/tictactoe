@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Tic-Tac-Toe",
+  "description": "A modern, AI-powered Tic-Tac-Toe game featuring a challenging Gemini AI opponent with dynamic commentary and a sleek UI.",
+  "requestFramePermissions": []
+}
